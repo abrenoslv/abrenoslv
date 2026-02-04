@@ -1,16 +1,31 @@
-## Hi there 👋
+# 👋 Hi, I'm Breno
 
-<!--
-**abrenoslv/abrenoslv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🧑‍💻 Software Engineering Student  
+⚙️ Java | Backend → Full Stack  
+📚 Constant learner  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Technologies & Tools
+- Java
+- Git & GitHub
+- SQL (learning)
+- Backend fundamentals
+
+---
+
+## 🎯 Current Focus
+- Strengthening Java fundamentals
+- Object-Oriented Programming
+- Backend development
+
+---
+
+## 📂 Featured Projects
+- Java basics and logic exercises  
+- Simple backend projects (in progress)
+
+---
+
+## 📫 Contact
+- GitHub: https://github.com/abrenoslv
